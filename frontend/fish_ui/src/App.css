@@ -1,0 +1,62 @@
+.App {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  background: #f5f7fb;
+}
+
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.subtitle {
+  color: #4b5563;
+}
+
+.file-input {
+  margin: 14px 0;
+}
+
+.preview-image,
+.heatmap-image {
+  width: 100%;
+  max-width: 460px;
+  border-radius: 8px;
+}
+
+.button-group {
+  display: flex;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.btn {
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 16px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: #2563eb;
+}
+
+.btn-secondary {
+  background: #7c3aed;
+}
+
+.results-section,
+.heatmap-section,
+.preview-section {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+  margin-top: 12px;
+}
